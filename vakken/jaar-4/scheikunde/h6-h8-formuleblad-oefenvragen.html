@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SK H6–H8 — Formuleblad & oefenvragen</title>
+<style>
+  :root{
+    --ink:#241c12;--moss:#8a6d4a;--moss-d:#5f4a30;--soil:#8a7a5e;
+    --leaf:#f1ebe2;--leaf-d:#e0d4c2;--paper:#faf8f4;--amber:#c47a2c;--line:#ded5c6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;line-height:1.55;font-size:17px}
+  header{background:linear-gradient(160deg,var(--moss-d),var(--moss));color:#f7f2ea;padding:34px 20px 26px}
+  header .kicker{font-family:ui-sans-serif,system-ui,sans-serif;text-transform:uppercase;
+    letter-spacing:.18em;font-size:12px;opacity:.85;margin:0 0 6px}
+  header h1{margin:0;font-size:28px;line-height:1.1;letter-spacing:-.01em}
+  header p{margin:10px 0 0;font-size:15px;opacity:.92;max-width:60ch;font-family:ui-sans-serif,system-ui,sans-serif}
+  nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);
+    padding:10px 14px;display:flex;gap:8px;overflow-x:auto;font-family:ui-sans-serif,system-ui,sans-serif}
+  nav a{flex:0 0 auto;text-decoration:none;color:var(--moss-d);background:var(--leaf);
+    border:1px solid var(--leaf-d);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+  nav a:hover{background:var(--leaf-d)}
+  main{max-width:760px;margin:0 auto;padding:8px 18px 60px}
+  section{margin-top:30px;scroll-margin-top:60px}
+  .bs{font-family:ui-sans-serif,system-ui,sans-serif;display:inline-block;background:var(--moss);
+    color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:5px;font-weight:700}
+  h2{font-size:21px;margin:10px 0 4px;letter-spacing:-.01em}
+  h3{font-size:17px;margin:18px 0 2px;color:var(--moss-d)}
+  ul{margin:6px 0 8px;padding-left:20px}
+  li{margin:4px 0}
+  b.t{color:var(--moss-d)}
+  .term{background:#fff;border:1px solid var(--line);border-radius:10px;padding:2px 16px;margin:12px 0}
+  .term dt{font-weight:700;color:var(--moss-d);margin-top:12px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:15px}
+  .term dd{margin:3px 0 12px;font-size:15px}
+  .formule{background:#fff;border:1px solid var(--line);border-left:4px solid var(--moss);border-radius:8px;
+    padding:10px 16px;margin:12px 0;font-family:ui-sans-serif,system-ui,sans-serif;font-size:16px;text-align:center}
+  .ex{background:#fbf7f0;border:1px solid var(--leaf-d);border-radius:10px;padding:4px 16px 12px;margin:14px 0}
+  .ex h4{font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px;color:var(--moss-d);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.06em}
+  .ex p{font-size:15px;margin:6px 0}
+  table{border-collapse:collapse;width:100%;margin:12px 0;font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
+  th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:var(--moss);color:#fff;font-weight:600}
+  tr:nth-child(even) td{background:#f3eee5}
+  .tip{background:#fdf4e7;border:1px solid #f0dcc0;border-radius:8px;padding:10px 14px;margin:12px 0;
+    font-size:15px;font-family:ui-sans-serif,system-ui,sans-serif}
+  .tip b{color:var(--amber)}
+  .quiz{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 16px;margin-top:14px}
+  details{border-bottom:1px solid var(--line);padding:10px 0}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;gap:8px;align-items:flex-start}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"?";flex:0 0 auto;width:22px;height:22px;background:var(--moss);color:#fff;
+    border-radius:50%;font-size:13px;display:flex;align-items:center;justify-content:center;font-family:ui-sans-serif,system-ui,sans-serif}
+  details[open] summary::before{content:"✓";background:var(--amber)}
+  .ans{margin:8px 0 2px 30px;font-size:15px;color:#3a2f1f}
+  .goal{font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px;color:var(--soil);font-weight:600;margin:0 0 10px}
+  footer{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;color:var(--soil);text-align:center;padding:0 18px 40px}
+</style>
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+<header>
+  <a class="home" href="../../../index.html">← Alle vakken</a>
+  <p class="kicker">Scheikunde · H6 – H8</p>
+  <h1>Formuleblad & oefenvragen</h1>
+  <p>Alle formules van evenwicht, zuren en basen op één plek, het rekenrecept en gemengde oefenvragen voor de toets.</p>
+</header>
+
+<nav>
+  <a href="#formules">Formuleblad</a>
+  <a href="#recept">Rekenrecept</a>
+  <a href="#evenwicht">Evenwicht verschuiven</a>
+  <a href="#toets">Oefenvragen</a>
+</nav>
+
+<main>
+
+<section id="formules">
+  <span class="bs">Overzicht</span>
+  <h2>Formuleblad</h2>
+  <table>
+    <tr><th>Wat</th><th>Formule</th><th>Binas</th></tr>
+    <tr><td>Molariteit</td><td>mol ÷ volume (L)</td><td>–</td></tr>
+    <tr><td>pH</td><td>pH = −log [H₃O⁺]</td><td>37I</td></tr>
+    <tr><td>[H₃O⁺]</td><td>[H₃O⁺] = 10<sup>−pH</sup></td><td>37I</td></tr>
+    <tr><td>pOH</td><td>pOH = −log [OH⁻]</td><td>37I</td></tr>
+    <tr><td>[OH⁻]</td><td>[OH⁻] = 10<sup>−pOH</sup></td><td>37I</td></tr>
+    <tr><td>Verband (298 K)</td><td>pH + pOH = 14,00</td><td>37I</td></tr>
+    <tr><td>Evenwichtsvoorwaarde</td><td>K = [producten]<sup>coëff</sup> ÷ [beginstoffen]<sup>coëff</sup> (geen s of l)</td><td>–</td></tr>
+    <tr><td>Zuurconstante</td><td>K<sub>z</sub> = [H₃O⁺] · [Z⁻] ÷ [HZ]</td><td>49</td></tr>
+    <tr><td>Baseconstante</td><td>K<sub>b</sub> = [HB⁺] · [OH⁻] ÷ [B]</td><td>49</td></tr>
+    <tr><td>abc-formule</td><td>x = (−b ± √(b² − 4ac)) ÷ 2a</td><td>36C</td></tr>
+  </table>
+  <div class="tip"><b>Significantie:</b> decimalen van pH/pOH = significante cijfers van [H₃O⁺]/[OH⁻].</div>
+</section>
+
+<section id="recept">
+  <span class="bs">Stappenplan</span>
+  <h2>Rekenrecept zwak zuur of zwakke base</h2>
+  <ol>
+    <li>Schrijf de evenwichtsreactie met water.</li>
+    <li>Maak een BOE-tabel; stel [H₃O⁺] (of [OH⁻]) = x.</li>
+    <li>Vul de evenwichtsvoorwaarde in met K<sub>z</sub> of K<sub>b</sub> uit Binas 49.</li>
+    <li>Los op (abc-formule, of verwaarloos x in de noemer en controleer).</li>
+    <li>Reken door naar pH (bij basen eerst pOH).</li>
+  </ol>
+</section>
+
+<section id="evenwicht">
+  <span class="bs">H6</span>
+  <h2>Evenwicht verschuiven</h2>
+  <table>
+    <tr><th>Verandering</th><th>Evenwicht verschuift</th><th>K verandert?</th></tr>
+    <tr><td>Beginstof toevoegen (of product verwijderen)</td><td>naar rechts</td><td>nee</td></tr>
+    <tr><td>Product toevoegen (of beginstof verwijderen)</td><td>naar links</td><td>nee</td></tr>
+    <tr><td>Volume kleiner / druk hoger</td><td>naar kant met minste (gas)deeltjes</td><td>nee</td></tr>
+    <tr><td>Volume groter / verdunnen</td><td>naar kant met meeste deeltjes</td><td>nee</td></tr>
+    <tr><td>Temperatuur hoger</td><td>naar de endotherme kant</td><td>ja</td></tr>
+    <tr><td>Temperatuur lager</td><td>naar de exotherme kant</td><td>ja</td></tr>
+    <tr><td>Katalysator</td><td>niet; alleen kortere insteltijd</td><td>nee</td></tr>
+  </table>
+</section>
+
+<section id="toets">
+  <h2 style="color:var(--moss-d)">Oefenvragen</h2>
+  <p class="goal">Tik op een vraag voor het antwoord. Reken eerst zelf.</p>
+  <div class="quiz">
+    <details><summary>(H6) Waarom verloopt een reactie sneller bij hogere temperatuur?</summary>
+      <p class="ans">De deeltjes bewegen sneller: ze botsen vaker én harder, dus meer effectieve botsingen per seconde.</p></details>
+    <details><summary>(H6) Wat doet een katalysator met de activeringsenergie, de reactie-energie en de ligging van een evenwicht?</summary>
+      <p class="ans">Activeringsenergie omlaag; reactie-energie gelijk; ligging gelijk. Alleen de insteltijd wordt korter.</p></details>
+    <details><summary>(H6) Je lost 5,85 g NaCl op tot 250 mL. Bereken [Cl⁻].</summary>
+      <p class="ans">5,85 ÷ 58,44 = 0,100 mol → 0,100 ÷ 0,250 L = 0,400 M. NaCl → Na⁺ + Cl⁻ (1 : 1), dus [Cl⁻] = 0,400 M.</p></details>
+    <details><summary>(H6) Geef de evenwichtsvoorwaarde van N₂ (g) + 3 H₂ (g) ⇌ 2 NH₃ (g) en van CaCO₃ (s) ⇌ Ca²⁺ (aq) + CO₃²⁻ (aq).</summary>
+      <p class="ans">K = [NH₃]² ÷ ([N₂] · [H₂]³) en K<sub>s</sub> = [Ca²⁺] · [CO₃²⁻] (vaste stof doet niet mee).</p></details>
+    <details><summary>(H6) De reactie naar rechts van N₂ + 3 H₂ ⇌ 2 NH₃ is exotherm. Wat gebeurt er bij temperatuurverhoging en bij volumeverkleining?</summary>
+      <p class="ans">Temperatuur omhoog: naar de endotherme kant (links), K wordt kleiner. Volume kleiner: naar de kant met minste gasdeeltjes (rechts), K blijft gelijk.</p></details>
+    <details><summary>(H7) Bereken de pH van 0,025 M zoutzuur.</summary>
+      <p class="ans">[H₃O⁺] = 0,025 M → pH = −log 0,025 = 1,60.</p></details>
+    <details><summary>(H7) Een oplossing heeft pH 3,40. Bereken [H₃O⁺].</summary>
+      <p class="ans">[H₃O⁺] = 10<sup>−3,40</sup> = 4,0 · 10⁻⁴ M.</p></details>
+    <details><summary>(H7) Bereken de pH van 1,0 M azijnzuur (K<sub>z</sub> = 1,8 · 10⁻⁵).</summary>
+      <p class="ans">x² ÷ (1,0 − x) = 1,8 · 10⁻⁵ → x = 4,2 · 10⁻³ M (verwaarlozen mag: 1,0 − 0,0042 = 1,0). pH = 2,37.</p></details>
+    <details><summary>(H7) Geef de notatie van een oplossing van zwavelzuur en van azijnzuur.</summary>
+      <p class="ans">Zwavelzuur: 2 H₃O⁺ (aq) + SO₄²⁻ (aq). Azijnzuur: CH₃COOH (aq).</p></details>
+    <details><summary>(H8) Bereken de pH van 0,015 M Ba(OH)₂.</summary>
+      <p class="ans">[OH⁻] = 2 × 0,015 = 0,030 M → pOH = 1,52 → pH = 12,48.</p></details>
+    <details><summary>(H8) Een oplossing heeft pH 11,30. Bereken [OH⁻].</summary>
+      <p class="ans">pOH = 2,70 → [OH⁻] = 2,0 · 10⁻³ M.</p></details>
+    <details><summary>(H8) Een 0,10 M oplossing van een zwakke base heeft pH 11,00. Bereken K<sub>b</sub>.</summary>
+      <p class="ans">[OH⁻] = [HB⁺] = 1,0 · 10⁻³ M; [B] = 0,099 M → K<sub>b</sub> = 1,0 · 10⁻⁵.</p></details>
+    <details><summary>(H8) Geef de reactievergelijking van zoutzuur met ammonia.</summary>
+      <p class="ans">H₃O⁺ (aq) + NH₃ (aq) → H₂O (l) + NH₄⁺ (aq).</p></details>
+    <details><summary>(H8) 25,00 mL kaliloog reageert precies met 12,50 mL 0,200 M zwavelzuur. Bereken de molariteit van de kaliloog.</summary>
+      <p class="ans">2,50 · 10⁻³ mol H₂SO₄ → 5,00 · 10⁻³ mol H₃O⁺ = mol OH⁻ → ÷ 0,02500 L = 0,200 M.</p></details>
+  </div>
+  <div class="tip"><b>Meer oefenen:</b> maak in het boek de opgaven met een ster (C-opgaven) en de gemengde opgaven: H6 p. 194, H7 p. 215, H8 achter 8.3.</div>
+</section>
+
+<footer>H6 – H8 · Formuleblad en gemengde oefenvragen.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SK H8 — Basen</title>
+<style>
+  :root{
+    --ink:#241c12;--moss:#8a6d4a;--moss-d:#5f4a30;--soil:#8a7a5e;
+    --leaf:#f1ebe2;--leaf-d:#e0d4c2;--paper:#faf8f4;--amber:#c47a2c;--line:#ded5c6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;line-height:1.55;font-size:17px}
+  header{background:linear-gradient(160deg,var(--moss-d),var(--moss));color:#f7f2ea;padding:34px 20px 26px}
+  header .kicker{font-family:ui-sans-serif,system-ui,sans-serif;text-transform:uppercase;
+    letter-spacing:.18em;font-size:12px;opacity:.85;margin:0 0 6px}
+  header h1{margin:0;font-size:28px;line-height:1.1;letter-spacing:-.01em}
+  header p{margin:10px 0 0;font-size:15px;opacity:.92;max-width:60ch;font-family:ui-sans-serif,system-ui,sans-serif}
+  nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);
+    padding:10px 14px;display:flex;gap:8px;overflow-x:auto;font-family:ui-sans-serif,system-ui,sans-serif}
+  nav a{flex:0 0 auto;text-decoration:none;color:var(--moss-d);background:var(--leaf);
+    border:1px solid var(--leaf-d);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+  nav a:hover{background:var(--leaf-d)}
+  main{max-width:760px;margin:0 auto;padding:8px 18px 60px}
+  section{margin-top:30px;scroll-margin-top:60px}
+  .bs{font-family:ui-sans-serif,system-ui,sans-serif;display:inline-block;background:var(--moss);
+    color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:5px;font-weight:700}
+  h2{font-size:21px;margin:10px 0 4px;letter-spacing:-.01em}
+  h3{font-size:17px;margin:18px 0 2px;color:var(--moss-d)}
+  ul{margin:6px 0 8px;padding-left:20px}
+  li{margin:4px 0}
+  b.t{color:var(--moss-d)}
+  .term{background:#fff;border:1px solid var(--line);border-radius:10px;padding:2px 16px;margin:12px 0}
+  .term dt{font-weight:700;color:var(--moss-d);margin-top:12px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:15px}
+  .term dd{margin:3px 0 12px;font-size:15px}
+  .formule{background:#fff;border:1px solid var(--line);border-left:4px solid var(--moss);border-radius:8px;
+    padding:10px 16px;margin:12px 0;font-family:ui-sans-serif,system-ui,sans-serif;font-size:16px;text-align:center}
+  .ex{background:#fbf7f0;border:1px solid var(--leaf-d);border-radius:10px;padding:4px 16px 12px;margin:14px 0}
+  .ex h4{font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px;color:var(--moss-d);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.06em}
+  .ex p{font-size:15px;margin:6px 0}
+  table{border-collapse:collapse;width:100%;margin:12px 0;font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
+  th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:var(--moss);color:#fff;font-weight:600}
+  tr:nth-child(even) td{background:#f3eee5}
+  .tip{background:#fdf4e7;border:1px solid #f0dcc0;border-radius:8px;padding:10px 14px;margin:12px 0;
+    font-size:15px;font-family:ui-sans-serif,system-ui,sans-serif}
+  .tip b{color:var(--amber)}
+  .quiz{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 16px;margin-top:14px}
+  details{border-bottom:1px solid var(--line);padding:10px 0}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;gap:8px;align-items:flex-start}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"?";flex:0 0 auto;width:22px;height:22px;background:var(--moss);color:#fff;
+    border-radius:50%;font-size:13px;display:flex;align-items:center;justify-content:center;font-family:ui-sans-serif,system-ui,sans-serif}
+  details[open] summary::before{content:"✓";background:var(--amber)}
+  .ans{margin:8px 0 2px 30px;font-size:15px;color:#3a2f1f}
+  .goal{font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px;color:var(--soil);font-weight:600;margin:0 0 10px}
+  footer{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;color:var(--soil);text-align:center;padding:0 18px 40px}
+</style>
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+<header>
+  <a class="home" href="../../../index.html">← Alle vakken</a>
+  <p class="kicker">Scheikunde · Hoofdstuk 8</p>
+  <h1>Basen</h1>
+  <p>Sterke en zwakke basen, pOH en K<sub>b</sub>, zuur-basereacties opstellen en titreren.</p>
+</header>
+
+<nav>
+  <a href="#basen">8.1 Basen in water</a>
+  <a href="#tabel">Basentabel</a>
+  <a href="#ph">8.2 pH van basen</a>
+  <a href="#reactie">8.3 Zuur-basereacties</a>
+  <a href="#titratie">Titratie</a>
+  <a href="#toets">Zelftoets</a>
+</nav>
+
+<main>
+
+<section id="basen">
+  <span class="bs">§8.1</span>
+  <h2>Basen in water</h2>
+  <dl class="term">
+    <dt>Base</dt>
+    <dd>Deeltje dat één of meer H⁺-ionen kan <b class="t">opnemen</b>. Met water ontstaan <b class="t">OH⁻-ionen</b> → pH &gt; 7, geleidt stroom.</dd>
+    <dt>Sterke base</dt>
+    <dd>Reageert volledig met water → noteer de <b class="t">ionen</b>. Oxides en sulfides met een r in Binas 45A reageren als sterke base.</dd>
+    <dt>Zwakke base</dt>
+    <dd>Evenwichtsreactie → noteer de <b class="t">base zelf</b>.</dd>
+    <dt>Meerwaardige base</dt>
+    <dd>Kan meer H⁺ opnemen (O²⁻, CO₃²⁻). De tweede stap bij carbonaat in water verwaarloos je.</dd>
+    <dt>Amines</dt>
+    <dd>Organische zwakke basen; het N-atoom neemt een H⁺ op.</dd>
+  </dl>
+  <div class="formule">Na₂O + H₂O → 2 Na⁺ + 2 OH⁻ &nbsp; (sterk)</div>
+  <div class="formule">NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ &nbsp; (zwak)</div>
+  <ul>
+    <li><b class="t">Zout met een basisch ion</b>: eerst de oplosvergelijking, dan de reactie van het ion met water. Bijv. NaF → Na⁺ + F⁻, daarna F⁻ + H₂O ⇌ HF + OH⁻.</li>
+    <li><b class="t">Natronloog</b> = NaOH in water: Na⁺ (aq) + OH⁻ (aq). <b class="t">Ammonia</b> = NH₃ in water: NH₃ (aq).</li>
+    <li>Slecht oplosbare zouten (CaCO₃) reageren nauwelijks met water: pH ≈ 7.</li>
+  </ul>
+</section>
+
+<section id="tabel">
+  <span class="bs">Kennen!</span>
+  <h2>Basentabel</h2>
+  <table>
+    <tr><th>Naam base</th><th>Formule</th><th>Sterk/zwak</th></tr>
+    <tr><td>oxide-ion</td><td>O²⁻</td><td>sterk</td></tr>
+    <tr><td>hydroxide-ion</td><td>OH⁻</td><td>sterk</td></tr>
+    <tr><td>ammoniak</td><td>NH₃</td><td>zwak</td></tr>
+    <tr><td>carbonaation</td><td>CO₃²⁻</td><td>zwak</td></tr>
+    <tr><td>waterstofcarbonaation</td><td>HCO₃⁻</td><td>zwak</td></tr>
+  </table>
+</section>
+
+<section id="ph">
+  <span class="bs">§8.2</span>
+  <h2>pH van basen in water</h2>
+  <div class="formule">pOH = −log [OH⁻] &nbsp;&nbsp;|&nbsp;&nbsp; [OH⁻] = 10<sup>−pOH</sup> &nbsp; (Binas 37I)</div>
+  <div class="formule">Bij 298 K: &nbsp; pH + pOH = 14,00</div>
+  <ul>
+    <li>Significantie werkt hetzelfde als bij zuren: decimalen pOH = significante cijfers [OH⁻].</li>
+    <li><b class="t">Sterke base</b>: [OH⁻] → pOH → pH. Let op de molverhouding.</li>
+    <li><b class="t">pH → [OH⁻]</b>: pOH = 14,00 − pH, dan [OH⁻] = 10<sup>−pOH</sup>.</li>
+  </ul>
+  <div class="ex">
+    <h4>Voorbeeld — 0,010 M Ca(OH)₂</h4>
+    <p>Ca(OH)₂ → Ca²⁺ + 2 OH⁻, dus [OH⁻] = 0,020 M → pOH = 1,70 → pH = <b class="t">12,30</b>.</p>
+  </div>
+  <h3>Zwakke base en K<sub>b</sub></h3>
+  <div class="formule">B + H₂O ⇌ HB⁺ + OH⁻ &nbsp; → &nbsp; K<sub>b</sub> = [HB⁺] · [OH⁻] ÷ [B]</div>
+  <ul>
+    <li>Binas 49 (rechterkolom): <b class="t">onder OH⁻ = sterk</b>; tussen OH⁻ en H₂O = zwak. Hoe lager in de tabel, hoe kleiner K<sub>b</sub>, hoe zwakker.</li>
+    <li>Rekenen gaat net als bij zwakke zuren: BOE-tabel met x = [OH⁻], dan abc-formule of x verwaarlozen.</li>
+  </ul>
+  <div class="ex">
+    <h4>Voorbeeld — 2,0 M NH₃ (K<sub>b</sub> = 1,8 · 10⁻⁵)</h4>
+    <p>x² ÷ (2,0 − x) = 1,8 · 10⁻⁵ → x = √(3,6 · 10⁻⁵) = 0,0060 M = [OH⁻].</p>
+    <p>pOH = 2,22 → pH = <b class="t">11,78</b>.</p>
+  </div>
+</section>
+
+<section id="reactie">
+  <span class="bs">§8.3</span>
+  <h2>Zuur-basereacties</h2>
+  <dl class="term">
+    <dt>Zuur-basereactie</dt>
+    <dd>Het zuur (<b class="t">donor</b>) geeft een H⁺ aan de base (<b class="t">acceptor</b>). Herkennen: deeltjes voor en na de pijl verschillen één of meer H⁺.</dd>
+  </dl>
+  <div class="formule">H₃O⁺ + OH⁻ → 2 H₂O</div>
+  <p>Kan ook tussen gassen: NH₃ + HCl → NH₄⁺Cl⁻ (salmiak).</p>
+  <h3>Stappenplan reactievergelijking</h3>
+  <ol>
+    <li>Noteer alle aanwezige deeltjes juist (sterk zuur → H₃O⁺ + Z⁻; zwak zuur → HZ; sterke base → OH⁻; zwakke base → B; slecht oplosbaar zout → hele formule (s)).</li>
+    <li>Bepaal het zuur (Binas 49 links; bij sterk zuur reageert H₃O⁺ → H₂O).</li>
+    <li>Bepaal de base (Binas 49 rechts; bij sterke base reageert OH⁻ → H₂O).</li>
+    <li>Stel de vergelijking op en maak kloppend. Let op <b class="t">overmaat</b> (meerwaardig zuur/base geeft alle H⁺ af/neemt alle op) en <b class="t">vervolgreacties</b> (H₂CO₃ → CO₂ + H₂O).</li>
+  </ol>
+  <div class="ex">
+    <h4>Voorbeelden</h4>
+    <p>H₃PO₄ + overmaat natronloog: H₃PO₄ + 3 OH⁻ → PO₄³⁻ + 3 H₂O</p>
+    <p>Azijnzuur met kalk: 2 CH₃COOH + CaCO₃ (s) → Ca²⁺ + 2 CH₃COO⁻ + H₂CO₃</p>
+  </div>
+</section>
+
+<section id="titratie">
+  <span class="bs">Practicum</span>
+  <h2>Zuur-basetitratie</h2>
+  <p>Je bepaalt een onbekende molariteit door precies zoveel zuur (of base) met bekende molariteit toe te voegen tot alles heeft gereageerd. Het <b class="t">eindpunt</b> zie je met een indicator (bijv. broomthymolblauw, omslag rond pH 7). Gebruik een <b class="t">buret</b> en <b class="t">pipet</b>.</p>
+  <div class="tip"><b>Rekenstappen:</b> mL titrant → L → mol (× molariteit) → molverhouding uit de reactie → mol onbekende stof → ÷ volume = molariteit (eventueel × molaire massa voor g L⁻¹).</div>
+  <div class="ex">
+    <h4>Voorbeeld</h4>
+    <p>10,00 mL natronloog vraagt 13,36 mL 0,1050 M zoutzuur.</p>
+    <p>0,01336 L × 0,1050 = 1,403 · 10⁻³ mol H₃O⁺ = mol OH⁻ → 1,403 · 10⁻³ ÷ 0,01000 L = <b class="t">0,1403 M</b>.</p>
+  </div>
+</section>
+
+<section id="toets">
+  <h2 style="color:var(--moss-d)">Zelftoets</h2>
+  <p class="goal">Tik op een vraag voor het antwoord. Reken eerst zelf.</p>
+  <div class="quiz">
+    <details><summary>Wat is het verschil tussen natronloog en ammonia in notatie?</summary>
+      <p class="ans">Natronloog (sterk): Na⁺ (aq) + OH⁻ (aq). Ammonia (zwak): NH₃ (aq).</p></details>
+    <details><summary>Geef de reactie van natriumfluoride met water.</summary>
+      <p class="ans">NaF → Na⁺ + F⁻, daarna F⁻ + H₂O ⇌ HF + OH⁻.</p></details>
+    <details><summary>Bereken de pH van 0,015 M Ba(OH)₂.</summary>
+      <p class="ans">Ba(OH)₂ → Ba²⁺ + 2 OH⁻, dus [OH⁻] = 0,030 M. pOH = 1,52 → pH = 14,00 − 1,52 = 12,48.</p></details>
+    <details><summary>Een oplossing heeft pH 11,30. Bereken [OH⁻].</summary>
+      <p class="ans">pOH = 14,00 − 11,30 = 2,70 → [OH⁻] = 10<sup>−2,70</sup> = 2,0 · 10⁻³ M.</p></details>
+    <details><summary>Een 0,10 M oplossing van een zwakke base heeft pH 11,00. Bereken K<sub>b</sub>.</summary>
+      <p class="ans">pOH = 3,00 → [OH⁻] = [HB⁺] = 1,0 · 10⁻³ M; [B] = 0,10 − 0,0010 = 0,099 M. K<sub>b</sub> = (1,0 · 10⁻³)² ÷ 0,099 = 1,0 · 10⁻⁵.</p></details>
+    <details><summary>Geef de reactievergelijking van zoutzuur met ammonia.</summary>
+      <p class="ans">H₃O⁺ (aq) + NH₃ (aq) → H₂O (l) + NH₄⁺ (aq). Cl⁻ doet niet mee.</p></details>
+    <details><summary>Geef de reactie van zoutzuur met vast calciumcarbonaat (met vervolgreactie).</summary>
+      <p class="ans">2 H₃O⁺ + CaCO₃ (s) → Ca²⁺ + H₂CO₃ + 2 H₂O, en H₂CO₃ → CO₂ + H₂O. Samen: 2 H₃O⁺ + CaCO₃ (s) → Ca²⁺ + CO₂ + 3 H₂O.</p></details>
+    <details><summary>25,00 mL kaliloog reageert precies met 12,50 mL 0,200 M zwavelzuur. Bereken de molariteit van de kaliloog.</summary>
+      <p class="ans">mol H₂SO₄ = 0,01250 × 0,200 = 2,50 · 10⁻³ → H₃O⁺ = 5,00 · 10⁻³ mol (tweewaardig). H₃O⁺ : OH⁻ = 1 : 1 → 5,00 · 10⁻³ mol ÷ 0,02500 L = 0,200 M.</p></details>
+  </div>
+</section>
+
+<footer>Hoofdstuk 8 — Basen. Formules staan ook op het formuleblad (H6–H8 oefenen).</footer>
+</main>
+</body>
+</html>
