@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SK H7 — Zuren</title>
+<style>
+  :root{
+    --ink:#241c12;--moss:#8a6d4a;--moss-d:#5f4a30;--soil:#8a7a5e;
+    --leaf:#f1ebe2;--leaf-d:#e0d4c2;--paper:#faf8f4;--amber:#c47a2c;--line:#ded5c6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;line-height:1.55;font-size:17px}
+  header{background:linear-gradient(160deg,var(--moss-d),var(--moss));color:#f7f2ea;padding:34px 20px 26px}
+  header .kicker{font-family:ui-sans-serif,system-ui,sans-serif;text-transform:uppercase;
+    letter-spacing:.18em;font-size:12px;opacity:.85;margin:0 0 6px}
+  header h1{margin:0;font-size:28px;line-height:1.1;letter-spacing:-.01em}
+  header p{margin:10px 0 0;font-size:15px;opacity:.92;max-width:60ch;font-family:ui-sans-serif,system-ui,sans-serif}
+  nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);
+    padding:10px 14px;display:flex;gap:8px;overflow-x:auto;font-family:ui-sans-serif,system-ui,sans-serif}
+  nav a{flex:0 0 auto;text-decoration:none;color:var(--moss-d);background:var(--leaf);
+    border:1px solid var(--leaf-d);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+  nav a:hover{background:var(--leaf-d)}
+  main{max-width:760px;margin:0 auto;padding:8px 18px 60px}
+  section{margin-top:30px;scroll-margin-top:60px}
+  .bs{font-family:ui-sans-serif,system-ui,sans-serif;display:inline-block;background:var(--moss);
+    color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:5px;font-weight:700}
+  h2{font-size:21px;margin:10px 0 4px;letter-spacing:-.01em}
+  h3{font-size:17px;margin:18px 0 2px;color:var(--moss-d)}
+  ul{margin:6px 0 8px;padding-left:20px}
+  li{margin:4px 0}
+  b.t{color:var(--moss-d)}
+  .term{background:#fff;border:1px solid var(--line);border-radius:10px;padding:2px 16px;margin:12px 0}
+  .term dt{font-weight:700;color:var(--moss-d);margin-top:12px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:15px}
+  .term dd{margin:3px 0 12px;font-size:15px}
+  .formule{background:#fff;border:1px solid var(--line);border-left:4px solid var(--moss);border-radius:8px;
+    padding:10px 16px;margin:12px 0;font-family:ui-sans-serif,system-ui,sans-serif;font-size:16px;text-align:center}
+  .ex{background:#fbf7f0;border:1px solid var(--leaf-d);border-radius:10px;padding:4px 16px 12px;margin:14px 0}
+  .ex h4{font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px;color:var(--moss-d);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.06em}
+  .ex p{font-size:15px;margin:6px 0}
+  table{border-collapse:collapse;width:100%;margin:12px 0;font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
+  th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:var(--moss);color:#fff;font-weight:600}
+  tr:nth-child(even) td{background:#f3eee5}
+  .tip{background:#fdf4e7;border:1px solid #f0dcc0;border-radius:8px;padding:10px 14px;margin:12px 0;
+    font-size:15px;font-family:ui-sans-serif,system-ui,sans-serif}
+  .tip b{color:var(--amber)}
+  .quiz{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 16px;margin-top:14px}
+  details{border-bottom:1px solid var(--line);padding:10px 0}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;gap:8px;align-items:flex-start}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"?";flex:0 0 auto;width:22px;height:22px;background:var(--moss);color:#fff;
+    border-radius:50%;font-size:13px;display:flex;align-items:center;justify-content:center;font-family:ui-sans-serif,system-ui,sans-serif}
+  details[open] summary::before{content:"✓";background:var(--amber)}
+  .ans{margin:8px 0 2px 30px;font-size:15px;color:#3a2f1f}
+  .goal{font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px;color:var(--soil);font-weight:600;margin:0 0 10px}
+  footer{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;color:var(--soil);text-align:center;padding:0 18px 40px}
+</style>
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+<header>
+  <a class="home" href="../../../index.html">← Alle vakken</a>
+  <p class="kicker">Scheikunde · Hoofdstuk 7</p>
+  <h1>Zuren</h1>
+  <p>pH, sterke en zwakke zuren, de zuurconstante K<sub>z</sub> en pH-berekeningen — inclusief significantie.</p>
+</header>
+
+<nav>
+  <a href="#ph">7.1 pH</a>
+  <a href="#zuren">7.2 Zuren in water</a>
+  <a href="#tabel">Zurentabel</a>
+  <a href="#reken">7.3 pH-berekeningen</a>
+  <a href="#zwak">Zwak zuur</a>
+  <a href="#toets">Zelftoets</a>
+</nav>
+
+<main>
+
+<section id="ph">
+  <span class="bs">§7.1</span>
+  <h2>pH van een oplossing</h2>
+  <ul>
+    <li>pH &lt; 7 = <b class="t">zuur</b>, pH = 7 = <b class="t">neutraal</b> (zuiver water), pH &gt; 7 = <b class="t">basisch</b>. Meestal tussen 0 en 14.</li>
+    <li><b class="t">Logaritmische schaal</b>: 1 pH-eenheid lager = 10 × zoveel zure deeltjes.</li>
+    <li>pH bepalen met een <b class="t">indicator</b> (kleur hangt af van pH, Binas 52A), <b class="t">pH-papier</b> of een <b class="t">pH-meter</b>.</li>
+    <li>Indicator met <b class="t">omslaggebied</b> (bijv. methylrood 4,8–6,0): daartussen een mengkleur.</li>
+  </ul>
+  <div class="ex">
+    <h4>Voorbeeld</h4>
+    <p>pH 5,5 → pH 2,5 is 3 eenheden lager, dus 10³ = <b class="t">1000 × zo zuur</b>.</p>
+  </div>
+</section>
+
+<section id="zuren">
+  <span class="bs">§7.2</span>
+  <h2>Zuren in water</h2>
+  <dl class="term">
+    <dt>Zuur</dt>
+    <dd>Deeltje dat één of meer H⁺-ionen kan <b class="t">afstaan</b>. Met water ontstaan <b class="t">H₃O⁺-ionen</b> + een <b class="t">zuurrest</b>. De ionen geleiden stroom.</dd>
+    <dt>Sterk zuur</dt>
+    <dd>Reageert volledig (aflopend) met water → noteer de <b class="t">ionen</b>.</dd>
+    <dt>Zwak zuur</dt>
+    <dd>Evenwichtsreactie met water → noteer het <b class="t">niet-geïoniseerde zuur</b>.</dd>
+    <dt>Meerwaardig zuur</dt>
+    <dd>Kan meer dan één H⁺ afstaan (H₂SO₄, H₃PO₄, H₂CO₃).</dd>
+    <dt>Organische zuren</dt>
+    <dd>Alleen de H van de carboxylgroep (–COOH) reageert. Azijnzuur is dus eenwaardig.</dd>
+  </dl>
+  <div class="formule">HCl (g) + H₂O (l) → H₃O⁺ (aq) + Cl⁻ (aq) &nbsp; = zoutzuur</div>
+  <p>Hoe hoger [H₃O⁺], hoe zuurder en hoe lager de pH.</p>
+</section>
+
+<section id="tabel">
+  <span class="bs">Kennen!</span>
+  <h2>Zurentabel</h2>
+  <table>
+    <tr><th>Naam zuur</th><th>Formule</th><th>Notatie oplossing</th></tr>
+    <tr><td>waterstofchloride (sterk)</td><td>HCl</td><td>H₃O⁺ (aq) + Cl⁻ (aq)</td></tr>
+    <tr><td>zwavelzuur (sterk)</td><td>H₂SO₄</td><td>2 H₃O⁺ (aq) + SO₄²⁻ (aq)</td></tr>
+    <tr><td>salpeterzuur (sterk)</td><td>HNO₃</td><td>H₃O⁺ (aq) + NO₃⁻ (aq)</td></tr>
+    <tr><td>fosforzuur (zwak)</td><td>H₃PO₄</td><td>H₃PO₄ (aq)</td></tr>
+    <tr><td>azijnzuur (zwak)</td><td>CH₃COOH</td><td>CH₃COOH (aq)</td></tr>
+    <tr><td>koolzuur (zwak)</td><td>CO₂ + H₂O (H₂CO₃)</td><td>H₂CO₃ (aq)</td></tr>
+  </table>
+</section>
+
+<section id="reken">
+  <span class="bs">§7.3</span>
+  <h2>pH-berekeningen</h2>
+  <div class="formule">pH = −log [H₃O⁺] &nbsp;&nbsp;|&nbsp;&nbsp; [H₃O⁺] = 10<sup>−pH</sup> &nbsp; (Binas 37I)</div>
+  <div class="tip"><b>Significantie:</b> aantal <b>decimalen</b> van de pH = aantal <b>significante cijfers</b> van [H₃O⁺]. Bijv. [H₃O⁺] = 7,2 · 10⁻⁴ → pH = 3,14.</div>
+  <ul>
+    <li><b class="t">Sterk zuur</b>: [H₃O⁺] = molariteit van het zuur. Let op meerwaardig: H₂SO₄ geeft 2 ×.</li>
+  </ul>
+</section>
+
+<section id="zwak">
+  <span class="bs">Rekenmethode</span>
+  <h2>Zwak zuur en K<sub>z</sub></h2>
+  <div class="formule">HZ + H₂O ⇌ H₃O⁺ + Z⁻ &nbsp; → &nbsp; K<sub>z</sub> = [H₃O⁺] · [Z⁻] ÷ [HZ]</div>
+  <ul>
+    <li>K<sub>z</sub> hangt alleen af van de temperatuur; <b class="t">groter K<sub>z</sub> = sterker zuur</b>.</li>
+    <li>Binas 49: zuren <b class="t">boven H₃O⁺</b> zijn sterk.</li>
+    <li><b class="t">K<sub>z</sub> berekenen</b>: pH → [H₃O⁺], BOE-tabel, invullen.</li>
+    <li><b class="t">pH berekenen</b>: stel [H₃O⁺] = x, BOE-tabel, invullen: x² ÷ (c − x) = K<sub>z</sub>. Oplossen met de abc-formule, of x in de noemer <b class="t">verwaarlozen</b> als c − x = c binnen de significantie (controleer achteraf).</li>
+  </ul>
+  <div class="ex">
+    <h4>Voorbeeld — 2,0 M HF (K<sub>z</sub> = 6,3 · 10⁻⁴)</h4>
+    <table>
+      <tr><th></th><th>[HF]</th><th>[H₃O⁺]</th><th>[F⁻]</th></tr>
+      <tr><td>begin</td><td>2,0</td><td>0</td><td>0</td></tr>
+      <tr><td>omgezet</td><td>−x</td><td>+x</td><td>+x</td></tr>
+      <tr><td>eind</td><td>2,0 − x</td><td>x</td><td>x</td></tr>
+    </table>
+    <p>x² ÷ (2,0 − x) = 6,3 · 10⁻⁴ → x verwaarlozen: x² = 1,26 · 10⁻³ → x = 0,035 M.</p>
+    <p>Controle: 2,0 − 0,035 = 2,0 ✓. pH = −log 0,0355 = <b class="t">1,45</b>.</p>
+  </div>
+  <div class="tip"><b>Let op:</b> rond tussenantwoorden niet af voor je de log neemt — −log 0,035 geeft 1,46, maar met de onafgeronde x (0,0355) kom je op 1,45.</div>
+</section>
+
+<section id="toets">
+  <h2 style="color:var(--moss-d)">Zelftoets</h2>
+  <p class="goal">Tik op een vraag voor het antwoord. Reken eerst zelf.</p>
+  <div class="quiz">
+    <details><summary>Hoeveel keer zo zuur is een oplossing met pH 2 vergeleken met pH 5?</summary>
+      <p class="ans">10³ = 1000 keer.</p></details>
+    <details><summary>Wat is het verschil in notatie tussen een sterk en een zwak zuur in water?</summary>
+      <p class="ans">Sterk: noteer de ionen (H₃O⁺ + zuurrest). Zwak: noteer het niet-geïoniseerde zuur, bijv. CH₃COOH (aq).</p></details>
+    <details><summary>Geef de notatie van een oplossing van zwavelzuur en van azijnzuur.</summary>
+      <p class="ans">Zwavelzuur (sterk): 2 H₃O⁺ (aq) + SO₄²⁻ (aq). Azijnzuur (zwak): CH₃COOH (aq).</p></details>
+    <details><summary>Waarom is azijnzuur (CH₃COOH) eenwaardig terwijl het 4 H-atomen heeft?</summary>
+      <p class="ans">Alleen de H van de carboxylgroep (–COOH) kan als H⁺ worden afgestaan.</p></details>
+    <details><summary>Bereken de pH van 0,025 M zoutzuur.</summary>
+      <p class="ans">Sterk zuur: [H₃O⁺] = 0,025 M → pH = −log 0,025 = 1,60 (2 significante cijfers → 2 decimalen).</p></details>
+    <details><summary>Een oplossing heeft pH 3,40. Bereken [H₃O⁺].</summary>
+      <p class="ans">[H₃O⁺] = 10<sup>−3,40</sup> = 4,0 · 10⁻⁴ M (2 decimalen → 2 significante cijfers).</p></details>
+    <details><summary>Bereken de pH van 0,0050 M zwavelzuur.</summary>
+      <p class="ans">Tweewaardig sterk zuur: [H₃O⁺] = 2 × 0,0050 = 0,010 M → pH = 2,00.</p></details>
+    <details><summary>Bereken de pH van 1,0 M azijnzuur (K<sub>z</sub> = 1,8 · 10⁻⁵).</summary>
+      <p class="ans">x² ÷ (1,0 − x) = 1,8 · 10⁻⁵. x verwaarlozen: x = √(1,8 · 10⁻⁵) = 4,2 · 10⁻³ M. Controle: 1,0 − 0,0042 = 1,0 ✓. pH = 2,37.</p></details>
+    <details><summary>Een 0,10 M oplossing van een zwak zuur HZ heeft pH 3,00. Bereken K<sub>z</sub>.</summary>
+      <p class="ans">[H₃O⁺] = [Z⁻] = 1,0 · 10⁻³ M; [HZ] = 0,10 − 0,0010 = 0,099 M. K<sub>z</sub> = (1,0 · 10⁻³)² ÷ 0,099 = 1,0 · 10⁻⁵.</p></details>
+  </div>
+</section>
+
+<footer>Hoofdstuk 7 — Zuren. Formules staan ook op het formuleblad (H6–H8 oefenen).</footer>
+</main>
+</body>
+</html>
