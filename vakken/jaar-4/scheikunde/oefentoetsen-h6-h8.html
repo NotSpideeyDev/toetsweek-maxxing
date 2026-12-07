@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SK H6–H8 — Oefentoetsen</title>
+<style>
+  :root{
+    --ink:#241c12;--moss:#8a6d4a;--moss-d:#5f4a30;--soil:#8a7a5e;
+    --leaf:#f1ebe2;--leaf-d:#e0d4c2;--paper:#faf8f4;--amber:#c47a2c;--line:#ded5c6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;line-height:1.55;font-size:17px}
+  header{background:linear-gradient(160deg,var(--moss-d),var(--moss));color:#f7f2ea;padding:34px 20px 26px}
+  header .kicker{font-family:ui-sans-serif,system-ui,sans-serif;text-transform:uppercase;
+    letter-spacing:.18em;font-size:12px;opacity:.85;margin:0 0 6px}
+  header h1{margin:0;font-size:28px;line-height:1.1;letter-spacing:-.01em}
+  header p{margin:10px 0 0;font-size:15px;opacity:.92;max-width:60ch;font-family:ui-sans-serif,system-ui,sans-serif}
+  nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);
+    padding:10px 14px;display:flex;gap:8px;overflow-x:auto;font-family:ui-sans-serif,system-ui,sans-serif}
+  nav a{flex:0 0 auto;text-decoration:none;color:var(--moss-d);background:var(--leaf);
+    border:1px solid var(--leaf-d);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+  nav a:hover{background:var(--leaf-d)}
+  main{max-width:760px;margin:0 auto;padding:8px 18px 60px}
+  section{margin-top:30px;scroll-margin-top:60px}
+  .bs{font-family:ui-sans-serif,system-ui,sans-serif;display:inline-block;background:var(--moss);
+    color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:5px;font-weight:700}
+  h2{font-size:21px;margin:10px 0 4px;letter-spacing:-.01em}
+  h3{font-size:17px;margin:18px 0 2px;color:var(--moss-d)}
+  ul{margin:6px 0 8px;padding-left:20px}
+  li{margin:4px 0}
+  b.t{color:var(--moss-d)}
+  .term{background:#fff;border:1px solid var(--line);border-radius:10px;padding:2px 16px;margin:12px 0}
+  .term dt{font-weight:700;color:var(--moss-d);margin-top:12px;font-family:ui-sans-serif,system-ui,sans-serif;font-size:15px}
+  .term dd{margin:3px 0 12px;font-size:15px}
+  .formule{background:#fff;border:1px solid var(--line);border-left:4px solid var(--moss);border-radius:8px;
+    padding:10px 16px;margin:12px 0;font-family:ui-sans-serif,system-ui,sans-serif;font-size:16px;text-align:center}
+  .ex{background:#fbf7f0;border:1px solid var(--leaf-d);border-radius:10px;padding:4px 16px 12px;margin:14px 0}
+  .ex h4{font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px;color:var(--moss-d);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.06em}
+  .ex p{font-size:15px;margin:6px 0}
+  table{border-collapse:collapse;width:100%;margin:12px 0;font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
+  th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:var(--moss);color:#fff;font-weight:600}
+  tr:nth-child(even) td{background:#f3eee5}
+  .tip{background:#fdf4e7;border:1px solid #f0dcc0;border-radius:8px;padding:10px 14px;margin:12px 0;
+    font-size:15px;font-family:ui-sans-serif,system-ui,sans-serif}
+  .tip b{color:var(--amber)}
+  .quiz{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 16px;margin-top:14px}
+  details{border-bottom:1px solid var(--line);padding:10px 0}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;gap:8px;align-items:flex-start}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"?";flex:0 0 auto;width:22px;height:22px;background:var(--moss);color:#fff;
+    border-radius:50%;font-size:13px;display:flex;align-items:center;justify-content:center;font-family:ui-sans-serif,system-ui,sans-serif}
+  details[open] summary::before{content:"✓";background:var(--amber)}
+  .ans{margin:8px 0 2px 30px;font-size:15px;color:#3a2f1f}
+  .goal{font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px;color:var(--soil);font-weight:600;margin:0 0 10px}
+  footer{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;color:var(--soil);text-align:center;padding:0 18px 40px}
+</style>
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+<header>
+  <a class="home" href="../../../index.html">← Alle vakken</a>
+  <p class="kicker">Scheikunde · Oefentoetsen H6 – H8</p>
+  <h1>Korte oefentoetsen</h1>
+  <p>Drie mini-toetsen in de stijl van de hoofdstuktoetsen. Maak ze op papier met rekenmachine en Binas, en klap daarna de uitwerking open.</p>
+</header>
+
+<nav>
+  <a href="#h6">H6 Evenwicht</a>
+  <a href="#h7">H7 Zuren</a>
+  <a href="#h8">H8 Basen</a>
+</nav>
+
+<main>
+
+<section id="h6">
+  <span class="bs">Toets H6</span>
+  <h2>Reacties in evenwicht</h2>
+  <p class="goal">5 vragen · ± 15 minuten</p>
+  <div class="quiz">
+    <details><summary>1. Zink reageert met zoutzuur. Leg met het botsende-deeltjesmodel uit of zinkpoeder of een zinkkorrel (zelfde massa) sneller reageert. (T)</summary>
+      <p class="ans">Zinkpoeder: grotere verdelingsgraad, dus meer oppervlak. Er zijn meer botsingen per seconde tussen zinkatomen en H₃O⁺-ionen, dus meer effectieve botsingen per seconde en een hogere reactiesnelheid.</p></details>
+    <details><summary>2. Je lost 3,42 g Al₂(SO₄)₃ op tot 100 mL oplossing. Bereken [SO₄²⁻]. (T)</summary>
+      <p class="ans">Molaire massa Al₂(SO₄)₃ = 342,2 g mol⁻¹ → 3,42 ÷ 342,2 = 0,01000 mol.<br>
+      Al₂(SO₄)₃ → 2 Al³⁺ + 3 SO₄²⁻, dus mol SO₄²⁻ = 3 × 0,01000 = 0,0300 mol.<br>
+      [SO₄²⁻] = 0,0300 ÷ 0,100 L = <b class="t">0,300 M</b>.</p></details>
+    <details><summary>3. In een vat van 2,00 L breng je 0,800 mol SO₂ en 0,600 mol O₂. Bij evenwicht is er 0,400 mol SO₃: 2 SO₂ (g) + O₂ (g) ⇄ 2 SO₃ (g). Geef de evenwichtsvoorwaarde en bereken K. (T)</summary>
+      <p class="ans">K = [SO₃]² ÷ ([SO₂]² · [O₂])<br>
+      Begin: [SO₂] = 0,400; [O₂] = 0,300; [SO₃] = 0<br>
+      Omgezet: SO₃ +0,200 → SO₂ −0,200 en O₂ −0,100 (verhouding 2 : 1 : 2)<br>
+      Eind: [SO₂] = 0,200; [O₂] = 0,200; [SO₃] = 0,200<br>
+      K = 0,200² ÷ (0,200² × 0,200) = <b class="t">5,00</b></p></details>
+    <details><summary>4. De reactie naar rechts uit vraag 3 is exotherm. Wat gebeurt er met de ligging van het evenwicht en met K als je (a) afkoelt en (b) het volume groter maakt? (T)</summary>
+      <p class="ans">(a) Afkoelen: verschuift naar de exotherme kant, dus naar rechts. K wordt groter.<br>
+      (b) Volume groter: verschuift naar de kant met de meeste gasdeeltjes, dus naar links (3 tegen 2). K blijft gelijk.</p></details>
+    <details><summary>5. PbI₂ (s) ⇄ Pb²⁺ (aq) + 2 I⁻ (aq). Welk type evenwicht is dit? In een verzadigde oplossing is [I⁻] = 2,6 · 10⁻³ M. Bereken Ks. (K + T)</summary>
+      <p class="ans">Een oplosevenwicht (heterogeen evenwicht).<br>
+      [Pb²⁺] = ½ × 2,6 · 10⁻³ = 1,3 · 10⁻³ M<br>
+      Ks = [Pb²⁺] · [I⁻]² = 1,3 · 10⁻³ × (2,6 · 10⁻³)² = <b class="t">8,8 · 10⁻⁹</b> (PbI₂ (s) doet niet mee)</p></details>
+  </div>
+</section>
+
+<section id="h7">
+  <span class="bs">Toets H7</span>
+  <h2>Zuren</h2>
+  <p class="goal">5 vragen · ± 15 minuten</p>
+  <div class="quiz">
+    <details><summary>1. Wordt de pH van een zure oplossing hoger of lager als je verdunt met water? Leg uit. (T)</summary>
+      <p class="ans">Hoger (dichter bij 7): [H₃O⁺] wordt kleiner, en hoe lager [H₃O⁺], hoe hoger de pH.</p></details>
+    <details><summary>2. Natuurlijk regenwater heeft pH 5,60. Bereken de pH van regen die 20 keer zo zuur is. (I)</summary>
+      <p class="ans">[H₃O⁺] = 10<sup>−5,60</sup> = 2,5 · 10⁻⁶ M → × 20 = 5,0 · 10⁻⁵ M → pH = <b class="t">4,30</b>.<br>
+      Snelle manier: 5,60 − log 20 = 5,60 − 1,30 = 4,30.</p></details>
+    <details><summary>3. Geef de vergelijking van het oplossen van HCl in water en bereken de pH als 1,82 g HCl per liter is opgelost. (T)</summary>
+      <p class="ans">HCl (g) + H₂O (l) → H₃O⁺ (aq) + Cl⁻ (aq)<br>
+      1,82 ÷ 36,46 = 0,0499 mol per liter = [H₃O⁺] (sterk zuur)<br>
+      pH = −log 0,0499 = <b class="t">1,302</b> (3 significante cijfers → 3 decimalen)</p></details>
+    <details><summary>4. Een 0,10 M oplossing van zuur HZ heeft pH 2,88. Toon aan dat HZ zwak is en bereken Kz. (T)</summary>
+      <p class="ans">Als HZ sterk was, dan [H₃O⁺] = 0,10 M → pH = 1,00. De pH is hoger, dus niet alles is geïoniseerd: zwak zuur.<br>
+      [H₃O⁺] = [Z⁻] = 10<sup>−2,88</sup> = 1,3 · 10⁻³ M; [HZ] = 0,10 − 0,0013 = 0,099 M<br>
+      Kz = (1,3 · 10⁻³)² ÷ 0,099 = <b class="t">1,8 · 10⁻⁵</b></p></details>
+    <details><summary>5. Bereken de pH van 0,20 M mierenzuur, HCOOH (Kz = 1,8 · 10⁻⁴). Controleer of je mag verwaarlozen. (T)</summary>
+      <p class="ans">HCOOH + H₂O ⇄ H₃O⁺ + HCOO⁻ → x² ÷ (0,20 − x) = 1,8 · 10⁻⁴<br>
+      Verwaarlozen: x = √(3,6 · 10⁻⁵) = 6,0 · 10⁻³. Controle: 0,20 − 0,0060 = 0,194 → 0,19 ≠ 0,20, dus <b class="t">niet verwaarlozen</b>.<br>
+      abc: x² + 1,8 · 10⁻⁴·x − 3,6 · 10⁻⁵ = 0 → x = 5,9 · 10⁻³ M<br>
+      pH = −log 5,9 · 10⁻³ = <b class="t">2,23</b></p></details>
+  </div>
+</section>
+
+<section id="h8">
+  <span class="bs">Toets H8</span>
+  <h2>Basen</h2>
+  <p class="goal">5 vragen · ± 15 minuten</p>
+  <div class="quiz">
+    <details><summary>1. Bereken de pH van 0,250 M natronloog. (T)</summary>
+      <p class="ans">[OH⁻] = 0,250 M → pOH = −log 0,250 = 0,602 → pH = 14,00 − 0,602 = <b class="t">13,398</b></p></details>
+    <details><summary>2. Welke base zit in NaF, Na₂O en NaCN? Zet ze op volgorde van sterkte (sterkste eerst). (K + T)</summary>
+      <p class="ans">F⁻, O²⁻ en CN⁻.<br>Volgorde (Binas 49): <b class="t">O²⁻ &gt; CN⁻ &gt; F⁻</b>. O²⁻ staat onder OH⁻ en is dus sterk; CN⁻ heeft een grotere Kb dan F⁻.</p></details>
+    <details><summary>3. Je lost 0,62 g Na₂O op tot 500 mL. Geef de reactievergelijking en bereken de pH. (T)</summary>
+      <p class="ans">Na₂O (s) + H₂O (l) → 2 Na⁺ (aq) + 2 OH⁻ (aq)<br>
+      0,62 ÷ 61,98 = 0,010 mol Na₂O → 0,020 mol OH⁻ → [OH⁻] = 0,020 ÷ 0,500 = 0,040 M<br>
+      pOH = 1,40 → pH = <b class="t">12,60</b> (0,62 heeft 2 significante cijfers)</p></details>
+    <details><summary>4. Bereken de pH van 0,50 M ammonia (Kb = 1,8 · 10⁻⁵). (T)</summary>
+      <p class="ans">NH₃ + H₂O ⇄ NH₄⁺ + OH⁻ → x² ÷ (0,50 − x) = 1,8 · 10⁻⁵<br>
+      x = √(9,0 · 10⁻⁶) = 3,0 · 10⁻³ M. Controle: 0,50 − 0,0030 = 0,50 ✓<br>
+      pOH = 2,52 → pH = <b class="t">11,48</b></p></details>
+    <details><summary>5. 10,00 mL azijnzuuroplossing reageert precies met 16,65 mL 0,1000 M natronloog. Geef de reactievergelijking en bereken het azijnzuurgehalte in g L⁻¹. (T)</summary>
+      <p class="ans">CH₃COOH (aq) + OH⁻ (aq) → CH₃COO⁻ (aq) + H₂O (l)<br>
+      mol OH⁻ = 0,01665 × 0,1000 = 1,665 · 10⁻³ mol = mol CH₃COOH (1 : 1)<br>
+      Molariteit = 1,665 · 10⁻³ ÷ 0,01000 L = 0,1665 M<br>
+      × 60,05 g mol⁻¹ = <b class="t">9,998 g L⁻¹</b></p></details>
+  </div>
+</section>
+
+<footer>Oefentoetsen H6 – H8. Klopt iets niet? Vergelijk met het formuleblad.</footer>
+</main>
+</body>
+</html>
