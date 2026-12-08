@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NA H6 — Elektrische en magnetische velden</title>
+<style>
+  :root{
+    --ink:#14241c;--moss:#2a5340;--moss-d:#1b3a2c;--soil:#5e7466;
+    --leaf:#e6efe9;--leaf-d:#c9dccf;--paper:#f9fbf9;--amber:#c47a2c;--line:#d3ddd6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;line-height:1.55;font-size:17px}
+  header{background:linear-gradient(160deg,var(--moss-d),var(--moss));color:#f1f7f3;padding:34px 20px 26px}
+  header .kicker{font-family:ui-sans-serif,system-ui,sans-serif;text-transform:uppercase;
+    letter-spacing:.18em;font-size:12px;opacity:.85;margin:0 0 6px}
+  header h1{margin:0;font-size:28px;line-height:1.1;letter-spacing:-.01em}
+  header p{margin:10px 0 0;font-size:15px;opacity:.92;max-width:60ch;font-family:ui-sans-serif,system-ui,sans-serif}
+  nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);
+    padding:10px 14px;display:flex;gap:8px;overflow-x:auto;font-family:ui-sans-serif,system-ui,sans-serif}
+  nav a{flex:0 0 auto;text-decoration:none;color:var(--moss-d);background:var(--leaf);
+    border:1px solid var(--leaf-d);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+  nav a:hover{background:var(--leaf-d)}
+  main{max-width:760px;margin:0 auto;padding:8px 18px 60px}
+  section{margin-top:30px;scroll-margin-top:60px}
+  .bs{font-family:ui-sans-serif,system-ui,sans-serif;display:inline-block;background:var(--moss);
+    color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:5px;font-weight:700}
+  h2{font-size:21px;margin:10px 0 4px;letter-spacing:-.01em}
+  ul{margin:6px 0 8px;padding-left:20px}
+  li{margin:4px 0}
+  b.t{color:var(--moss-d)}
+  table{border-collapse:collapse;width:100%;margin:12px 0;font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
+  th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+  table.fx td.eq{font-family:"Cambria Math","Times New Roman",serif;font-size:17px;white-space:nowrap;
+    background:#fff;color:var(--moss-d);font-weight:600;width:1%}
+  table.fx td{background:#fff}
+  .tip{background:#fdf4e7;border:1px solid #f0dcc0;border-radius:8px;padding:10px 14px;margin:12px 0;
+    font-size:15px;font-family:ui-sans-serif,system-ui,sans-serif}
+  .tip b{color:var(--amber)}
+  .vb{background:var(--leaf);border:1px solid var(--leaf-d);border-radius:10px;padding:10px 16px;margin:12px 0;font-size:15px}
+  .vb .lbl{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--amber);font-weight:700;margin:0 0 4px}
+  .vb p{margin:0}
+  .vb details{border:none;padding:8px 0 2px}
+  .vb summary{font-size:14px;font-family:ui-sans-serif,system-ui,sans-serif;color:var(--moss-d)}
+  .quiz{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 16px;margin-top:14px}
+  details{border-bottom:1px solid var(--line);padding:10px 0}
+  details:last-child{border-bottom:none}
+  summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;gap:8px;align-items:flex-start}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"?";flex:0 0 auto;width:22px;height:22px;background:var(--moss);color:#fff;
+    border-radius:50%;font-size:13px;display:flex;align-items:center;justify-content:center;font-family:ui-sans-serif,system-ui,sans-serif}
+  details[open] summary::before{content:"✓";background:var(--amber)}
+  .ans{margin:8px 0 2px 30px;font-size:15px;color:#22362b}
+  .goal{font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px;color:var(--soil);font-weight:600;margin:0 0 10px}
+  footer{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;color:var(--soil);text-align:center;padding:0 18px 40px}
+</style>
+<link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+<header>
+  <a class="home" href="../../../../index.html">← Alle vakken</a>
+  <p class="kicker">Natuurkunde · Hoofdstuk 6</p>
+  <h1>Elektrische en magnetische velden</h1>
+  <p>Elektrische velden, wet van Coulomb, energie en spanning, elektronvolt en magnetische velden rond magneten, stroomdraden en spoelen. Zelftoets onderaan.</p>
+</header>
+
+<nav>
+  <a href="#p1">6.1 Elektrische velden</a>
+  <a href="#p2">6.2 Energie en spanning</a>
+  <a href="#p3">6.3 Magnetische velden</a>
+  <a href="#toets">Zelftoets</a>
+</nav>
+
+<main>
+
+<section id="p1">
+  <span class="bs">§6.1</span>
+  <h2>Elektrische velden</h2>
+  <ul>
+    <li><b class="t">Elektrisch veld</b>: ruimte waarin een lading een kracht ondervindt. Ladingen wekken het veld op, zoals massa een zwaartekrachtveld opwekt.</li>
+    <li><b class="t">Elektrische veldsterkte E</b> (N C⁻¹) = elektrische kracht per coulomb lading. Is een eigenschap van de ruimte, onafhankelijk van de geplaatste lading. E is een vector.</li>
+    <li><b class="t">Richting</b> van het veld = richting van de kracht op een <b class="t">positieve</b> lading: van + af, naar − toe. Op een negatieve lading werkt de kracht tegen de veldlijnen in.</li>
+    <li><b class="t">Veldlijnen</b>: pijlen in de richting van het veld. Dichter bij elkaar = sterker veld. Veldlijnen snijden elkaar nooit.</li>
+    <li><b class="t">Homogeen veld</b>: overal even sterk, evenwijdige veldlijnen op gelijke afstand (bijv. tussen twee platen).</li>
+    <li><b class="t">Radiaal veld</b>: loopt vanuit één punt uiteen; wordt zwakker verder weg (bijv. rond een geladen bol).</li>
+    <li><b class="t">Wet van Coulomb</b>: kracht tussen twee puntladingen. f = 8,99 · 10⁹ N m² C⁻² (Binas 7); r = afstand tussen de middelpunten. Gelijke ladingen stoten af, tegengestelde trekken aan.</li>
+    <li><b class="t">Doorslag/vonk</b>: bij groot spanningsverschil springen ladingen over (bliksem, plasmalamp); vaak bij punten.</li>
+  </ul>
+  <table class="fx">
+    <tr><td class="eq">F<sub>el</sub> = q · E</td><td>elektrische kracht in een veld</td></tr>
+    <tr><td class="eq">F<sub>el</sub> = f · q · Q / r²</td><td>wet van Coulomb</td></tr>
+    <tr><td class="eq">E = f · Q / r²</td><td>veldsterkte rond puntlading Q (beide formules gecombineerd)</td></tr>
+  </table>
+  <div class="vb">
+    <p class="lbl">Voorbeeldopdracht</p>
+    <p>Een alfadeeltje (q = 2e) bevindt zich in een veld met E = 5,0 N C⁻¹. Bereken de versnelling.</p>
+    <details><summary>Uitwerking</summary>
+      <p class="ans">F = q · E, daarna a = F / m (lading en massa uit Binas 7 en 25). F = 2 × 1,602 · 10⁻¹⁹ × 5,0 = 1,6 · 10⁻¹⁸ N → a = 2,4 · 10⁸ m s⁻².</p></details>
+  </div>
+</section>
+
+<section id="p2">
+  <span class="bs">§6.2</span>
+  <h2>Energie en spanning</h2>
+  <ul>
+    <li>Een geladen deeltje in een elektrisch veld heeft <b class="t">elektrische energie E<sub>el</sub></b>: potentiële energie die alleen van de positie afhangt (vergelijk zwaarte-energie).</li>
+    <li>Versnelt het deeltje, dan neemt E<sub>k</sub> toe en E<sub>el</sub> even veel af (behoud van energie). Werkt ook in een niet-homogeen veld; alleen begin- en eindpunt tellen.</li>
+    <li><b class="t">Spanning U</b> = verschil in elektrische energie per coulomb: U = ΔE<sub>el</sub> / q (in V).</li>
+    <li>Handige aanpak: bedenk eerst of het deeltje <b class="t">versnelt of afremt</b>. De toe- of afname van E<sub>k</sub> is in grootte gelijk aan |q · U|.</li>
+    <li><b class="t">Elektronvolt</b>: 1 eV = energie die een lading e krijgt bij 1 V spanning = 1,602 · 10⁻¹⁹ J (Binas 5 en 7).</li>
+    <li><b class="t">Toepassingen</b>: röntgenbuis (vacuüm, elektronen versnellen en remmen af op de anode → röntgenstraling); tl-buis/spaarlamp (botst steeds met gasatomen → licht); stroomdraad (botsingen met metaalrooster → warmte).</li>
+  </ul>
+  <table class="fx">
+    <tr><td class="eq">ΔE<sub>k</sub> = −ΔE<sub>el</sub></td><td>energiebehoud</td></tr>
+    <tr><td class="eq">ΔE<sub>el</sub> = q · U</td><td>elektrische energie en spanning</td></tr>
+    <tr><td class="eq">v = √(2 |q| U / m)</td><td>snelheid na versnellen vanuit stilstand (½ m v² = |q · U|)</td></tr>
+  </table>
+  <div class="vb">
+    <p class="lbl">Voorbeeldopdracht</p>
+    <p>Een elektron wordt vanuit stilstand versneld door een spanning van 10 kV. Bereken de eindsnelheid.</p>
+    <details><summary>Uitwerking</summary>
+      <p class="ans">½ m v² = |q · U| → v = √(2 × 1,602 · 10⁻¹⁹ × 10 · 10³ / 9,109 · 10⁻³¹) = 5,9 · 10⁷ m s⁻¹.</p></details>
+  </div>
+</section>
+
+<section id="p3">
+  <span class="bs">§6.3</span>
+  <h2>Magnetische velden</h2>
+  <ul>
+    <li>Magneten (en <b class="t">bewegende</b> ladingen) hebben een magnetisch veld. Stilstaande ladingen merken er niets van.</li>
+    <li><b class="t">Polen</b>: noord en zuid. Gelijke polen stoten af, ongelijke trekken aan. Een magneet is altijd een <b class="t">dipool</b>: losse noord- of zuidpolen bestaan niet.</li>
+    <li>De geografische noordpool van de aarde is een <b class="t">magnetische zuidpool</b>. Het aardveld lijkt op dat van een staafmagneet (in NL ca. 50 µT) en staat schuiner naar de polen toe.</li>
+    <li><b class="t">Veldlijnen</b>: buiten de magneet van <b class="t">N naar Z</b>, binnenin van Z naar N → altijd een <b class="t">gesloten kring</b>. Ze snijden elkaar nooit. Richting bepaal je met een kompasnaald.</li>
+    <li><b class="t">Magnetische veldsterkte B</b> in tesla (T). Meer veldlijnen per oppervlak = sterker veld. Koelkastmagneet ca. 5 mT, luidspreker ca. 1 T.</li>
+    <li><b class="t">Homogeen veld</b>: proefmagneet draait alleen. <b class="t">Inhomogeen veld</b>: proefmagneet draait én beweegt naar het sterkere veld.</li>
+    <li><b class="t">Permanente magneet</b>: altijd magnetisch (bijv. gestold vulkanisch gesteente).</li>
+    <li><b class="t">Stroomdraad</b>: cirkelvormige veldlijnen rond de draad, zwakker verder weg. <b class="t">Rechterhandregel draad</b>: duim = stroomrichting, gekromde vingers = richting veldlijnen.</li>
+    <li>Tekenen: ⊙ (punt) = uit het papier, ⊗ (kruis) = het papier in.</li>
+    <li><b class="t">Spoel/elektromagneet</b>: veld lijkt op dat van een staafmagneet. <b class="t">Rechterhandregel spoel</b>: vingers in de stroomrichting door de windingen, duim wijst naar de <b class="t">noordpool</b>.</li>
+    <li>Sterker veld in een spoel bij: grotere stroom, meer windingen, windingen dichter op elkaar.</li>
+  </ul>
+</section>
+
+<section id="toets">
+  <h2 style="color:var(--moss-d)">Zelftoets</h2>
+  <p class="goal">Tik op een vraag voor het antwoord.</p>
+  <div class="quiz">
+    <details><summary>Wat is de richting van een elektrisch veld?</summary>
+      <p class="ans">De richting van de kracht op een positieve lading: van + af, naar − toe.</p></details>
+    <details><summary>Wat is het verschil tussen een homogeen en een radiaal elektrisch veld?</summary>
+      <p class="ans">Homogeen: overal even sterk, evenwijdige veldlijnen (tussen twee platen). Radiaal: loopt vanuit één punt uiteen en wordt zwakker verder weg (rond een geladen bol).</p></details>
+    <details><summary>Wat gebeurt er met de kracht tussen twee ladingen als de afstand 2× zo groot wordt?</summary>
+      <p class="ans">F ∝ 1/r², dus de kracht wordt 4× zo klein.</p></details>
+    <details><summary>Wat is 1 elektronvolt?</summary>
+      <p class="ans">De energie die een lading e krijgt bij 1 V spanning: 1,602 · 10⁻¹⁹ J.</p></details>
+    <details><summary>Hoe lopen magnetische veldlijnen bij een staafmagneet?</summary>
+      <p class="ans">Buiten de magneet van N naar Z, binnenin van Z naar N: altijd een gesloten kring.</p></details>
+    <details><summary>Welke magnetische pool ligt bij de geografische noordpool?</summary>
+      <p class="ans">Een magnetische zuidpool (daarom wijst de noordpool van een kompas ernaartoe).</p></details>
+    <details><summary>Hoe bepaal je de noordpool van een spoel?</summary>
+      <p class="ans">Rechterhandregel spoel: vingers in de stroomrichting door de windingen, duim wijst naar de noordpool.</p></details>
+    <details><summary>Noem drie manieren om het magnetisch veld van een spoel sterker te maken.</summary>
+      <p class="ans">Grotere stroom, meer windingen, windingen dichter op elkaar.</p></details>
+  </div>
+</section>
+
+<footer>NOVA Natuurkunde VWO · Hoofdstuk 6 · §6.4 Lorentzkracht en §6.5 Inductie volgen nog.</footer>
+</main>
+</body>
+</html>
