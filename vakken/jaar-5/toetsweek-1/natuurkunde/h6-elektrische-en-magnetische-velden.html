@@ -64,14 +64,17 @@
   <a class="home" href="../../../../index.html">← Alle vakken</a>
   <p class="kicker">Natuurkunde · Hoofdstuk 6</p>
   <h1>Elektrische en magnetische velden</h1>
-  <p>Elektrische velden, wet van Coulomb, energie en spanning, elektronvolt en magnetische velden rond magneten, stroomdraden en spoelen. Zelftoets onderaan.</p>
+  <p>Elektrische velden, wet van Coulomb, energie en spanning, magnetische velden, lorentzkracht en inductiespanning. Met formuleblad, handregels en 14 oefenvragen onderaan.</p>
 </header>
 
 <nav>
   <a href="#p1">6.1 Elektrische velden</a>
   <a href="#p2">6.2 Energie en spanning</a>
   <a href="#p3">6.3 Magnetische velden</a>
-  <a href="#toets">Zelftoets</a>
+  <a href="#p4">6.4 Lorentzkracht</a>
+  <a href="#p5">6.5 Inductiespanning</a>
+  <a href="#formules">Formuleblad</a>
+  <a href="#toets">Oefenvragen</a>
 </nav>
 
 <main>
@@ -144,30 +147,111 @@
   </ul>
 </section>
 
-<section id="toets">
-  <h2 style="color:var(--moss-d)">Zelftoets</h2>
-  <p class="goal">Tik op een vraag voor het antwoord.</p>
-  <div class="quiz">
-    <details><summary>Wat is de richting van een elektrisch veld?</summary>
-      <p class="ans">De richting van de kracht op een positieve lading: van + af, naar − toe.</p></details>
-    <details><summary>Wat is het verschil tussen een homogeen en een radiaal elektrisch veld?</summary>
-      <p class="ans">Homogeen: overal even sterk, evenwijdige veldlijnen (tussen twee platen). Radiaal: loopt vanuit één punt uiteen en wordt zwakker verder weg (rond een geladen bol).</p></details>
-    <details><summary>Wat gebeurt er met de kracht tussen twee ladingen als de afstand 2× zo groot wordt?</summary>
-      <p class="ans">F ∝ 1/r², dus de kracht wordt 4× zo klein.</p></details>
-    <details><summary>Wat is 1 elektronvolt?</summary>
-      <p class="ans">De energie die een lading e krijgt bij 1 V spanning: 1,602 · 10⁻¹⁹ J.</p></details>
-    <details><summary>Hoe lopen magnetische veldlijnen bij een staafmagneet?</summary>
-      <p class="ans">Buiten de magneet van N naar Z, binnenin van Z naar N: altijd een gesloten kring.</p></details>
-    <details><summary>Welke magnetische pool ligt bij de geografische noordpool?</summary>
-      <p class="ans">Een magnetische zuidpool (daarom wijst de noordpool van een kompas ernaartoe).</p></details>
-    <details><summary>Hoe bepaal je de noordpool van een spoel?</summary>
-      <p class="ans">Rechterhandregel spoel: vingers in de stroomrichting door de windingen, duim wijst naar de noordpool.</p></details>
-    <details><summary>Noem drie manieren om het magnetisch veld van een spoel sterker te maken.</summary>
-      <p class="ans">Grotere stroom, meer windingen, windingen dichter op elkaar.</p></details>
+<section id="p4">
+  <span class="bs">§6.4</span>
+  <h2>Lorentzkracht</h2>
+  <ul>
+    <li><b class="t">Lorentzkracht F<sub>L</sub></b>: kracht op een <b class="t">bewegende</b> lading of een <b class="t">stroomdraad</b> in een magneetveld. Staat loodrecht op de beweging én loodrecht op B.</li>
+    <li><b class="t">Linkerhandregel</b>: veldlijnen prikken in je handpalm, vingers in de <b class="t">stroomrichting</b>, duim = richting F<sub>L</sub>.</li>
+    <li>Positief deeltje beweegt mee met de stroom; <b class="t">negatief deeltje (elektron) beweegt tegen de stroom in</b> → vingers dan tegen de bewegingsrichting in.</li>
+    <li>B = alleen de component <b class="t">loodrecht</b> op de beweging/stroom. Beweegt het deeltje of loopt de draad evenwijdig aan B, dan is F<sub>L</sub> = 0.</li>
+    <li>F<sub>L</sub> staat loodrecht op v, dus verandert alleen de <b class="t">richting</b> van de snelheid, niet de grootte. De lorentzkracht verricht <b class="t">geen arbeid</b> (deeltje gaat een cirkelbaan in).</li>
+    <li>Redeneren met verhoudingen: v 2× zo groot en kracht moet 4× zo groot → B moet 2× zo groot (F<sub>L</sub> = B q v).</li>
+    <li><b class="t">Elektromotor</b>: stroom door een draadraam in een magneetveld; aan beide zijden tegengestelde stroom → draaiende beweging. Stroom omkeren als het raam rechtop staat, dan draait hij door.</li>
+    <li><b class="t">Luidspreker</b>: wisselstroom door een spoel in een vast magneetveld → wisselende F<sub>L</sub> → conus trilt. Hogere frequentie = sneller trillen; harder geluid = grotere uitwijking.</li>
+  </ul>
+  <table class="fx">
+    <tr><td class="eq">F<sub>L</sub> = B · q · v</td><td>lorentzkracht op een bewegend deeltje</td></tr>
+    <tr><td class="eq">F<sub>L</sub> = B · I · ℓ</td><td>lorentzkracht op een stroomdraad</td></tr>
+  </table>
+</section>
+
+<section id="p5">
+  <span class="bs">§6.5</span>
+  <h2>Inductiespanning</h2>
+  <ul>
+    <li><b class="t">Inductiespanning</b>: ontstaat als de <b class="t">magnetische flux</b> door een winding <b class="t">verandert</b>. Magneet in de spoel duwen geeft uitslag; stilhouden geen; eruit trekken geeft uitslag de andere kant op.</li>
+    <li>Maakt niet uit wat beweegt (spoel of magneet); ook alleen B sterker/zwakker maken werkt.</li>
+    <li><b class="t">Magnetische flux Φ</b> (weber, Wb) = maat voor het aantal veldlijnen door een oppervlak. α = hoek tussen B en de normaal van het oppervlak. Flux verander je via A, de grootte van B of de hoek.</li>
+    <li><b class="t">Hoe sneller de flux verandert, hoe groter U<sub>ind</sub>.</b> Een spoel = N windingen in serie, spanningen tellen op.</li>
+    <li>Constante fluxverandering: gebruik ΔΦ / Δt. Continu veranderend (draaiend raam): afgeleide nemen. Voorbeeld: Φ = B A cos(ωt) → U<sub>ind</sub> ∝ B A ω sin(ωt) → <b class="t">wisselspanning</b>.</li>
+    <li><b class="t">Dynamo/generator</b>: draaiende magneet of spoel → wisselspanning. Omgekeerde elektromotor: mechanische → elektrische energie (fiets, centrale, windmolen).</li>
+    <li><b class="t">Dynamische microfoon</b>: geluid laat membraan met spoeltje trillen in magneetveld → inductiespanning. Harder geluid = grotere spanning; hogere toon = hogere frequentie.</li>
+  </ul>
+  <table class="fx">
+    <tr><td class="eq">Φ = B<sub>⊥</sub> · A</td><td>magnetische flux</td></tr>
+    <tr><td class="eq">B<sub>⊥</sub> = B · cos α</td><td>component loodrecht op het oppervlak</td></tr>
+    <tr><td class="eq">U<sub>ind</sub> = N · dΦ/dt</td><td>inductiespanning</td></tr>
+  </table>
+  <div class="vb">
+    <p class="lbl">Voorbeeldopdracht</p>
+    <p>Een vierkant raam met zijde 5,0 cm wordt met 1,0 m s⁻¹ uit een veld van B = 20 mT getrokken. Bereken U<sub>ind</sub>.</p>
+    <details><summary>Uitwerking</summary>
+      <p class="ans">ΔA per seconde = zijde × v = 0,050 × 1,0 = 0,050 m² s⁻¹. ΔΦ/Δt = B · ΔA/Δt = 0,020 × 0,050 = 1,0 · 10⁻³ Wb s⁻¹ → U<sub>ind</sub> = 1,0 mV. Zodra het raam helemaal uit het veld is: U<sub>ind</sub> = 0.</p></details>
   </div>
 </section>
 
-<footer>NOVA Natuurkunde VWO · Hoofdstuk 6 · §6.4 Lorentzkracht en §6.5 Inductie volgen nog.</footer>
+<section id="formules">
+  <h2 style="color:var(--moss-d)">Formuleblad</h2>
+  <div class="tw"><table>
+    <tr><th>Wat</th><th>Formule</th><th>Eenheden</th></tr>
+    <tr><td>Elektrische kracht</td><td>F<sub>el</sub> = q · E</td><td>N, C, N C⁻¹</td></tr>
+    <tr><td>Wet van Coulomb</td><td>F<sub>el</sub> = f · q · Q / r²</td><td>f = 8,99 · 10⁹ N m² C⁻²</td></tr>
+    <tr><td>Energie en spanning</td><td>ΔE<sub>el</sub> = q · U</td><td>J, C, V</td></tr>
+    <tr><td>Behoud van energie</td><td>ΔE<sub>k</sub> = −ΔE<sub>el</sub></td><td>J</td></tr>
+    <tr><td>Kinetische energie</td><td>E<sub>k</sub> = ½ m v²</td><td>J, kg, m s⁻¹</td></tr>
+    <tr><td>Elektronvolt</td><td>1 eV = 1,602 · 10⁻¹⁹ J</td><td>–</td></tr>
+    <tr><td>Lorentzkracht deeltje</td><td>F<sub>L</sub> = B · q · v</td><td>N, T, C, m s⁻¹</td></tr>
+    <tr><td>Lorentzkracht draad</td><td>F<sub>L</sub> = B · I · ℓ</td><td>N, T, A, m</td></tr>
+    <tr><td>Magnetische flux</td><td>Φ = B<sub>⊥</sub> · A, met B<sub>⊥</sub> = B cos α</td><td>Wb, T, m²</td></tr>
+    <tr><td>Inductiespanning</td><td>U<sub>ind</sub> = N · dΦ/dt</td><td>V</td></tr>
+  </table></div>
+  <h3>Handregels</h3>
+  <div class="tw"><table>
+    <tr><th>Regel</th><th>Hand</th><th>Hoe</th></tr>
+    <tr><td>Veld rond stroomdraad</td><td>rechts</td><td>duim = stroom, vingers = veldlijnen</td></tr>
+    <tr><td>Veld in spoel</td><td>rechts</td><td>vingers = stroom door windingen, duim = noordpool</td></tr>
+    <tr><td>Lorentzkracht</td><td>links</td><td>B in handpalm, vingers = stroom (+), duim = F<sub>L</sub></td></tr>
+  </table></div>
+  <p class="tip"><b>Constanten (Binas 7):</b> e = 1,602 · 10⁻¹⁹ C, m<sub>e</sub> = 9,109 · 10⁻³¹ kg, m<sub>p</sub> = 1,673 · 10⁻²⁷ kg.</p>
+</section>
+
+<section id="toets">
+  <h2 style="color:var(--moss-d)">Oefenvragen</h2>
+  <p class="goal">Tik op een vraag voor het antwoord.</p>
+  <div class="quiz">
+    <details><summary>1. Een elektron bevindt zich in een homogeen veld van 2,0 · 10⁴ N C⁻¹. Bereken de kracht en de versnelling. (6.1)</summary>
+      <p class="ans">F = q · E = 1,602 · 10⁻¹⁹ × 2,0 · 10⁴ = 3,2 · 10⁻¹⁵ N. a = F / m = 3,2 · 10⁻¹⁵ / 9,109 · 10⁻³¹ = 3,5 · 10¹⁵ m s⁻², tegen de veldlijnen in (negatieve lading).</p></details>
+    <details><summary>2. Twee puntladingen van +2,0 µC en +3,0 µC liggen 10 cm uit elkaar. Bereken de kracht. Trekken ze aan of stoten ze af? (6.1)</summary>
+      <p class="ans">F = 8,99 · 10⁹ × (2,0 · 10⁻⁶ × 3,0 · 10⁻⁶) / 0,10² = 5,4 N. Gelijke ladingen: afstotend.</p></details>
+    <details><summary>3. Wat is het verschil tussen een homogeen en een radiaal elektrisch veld? (6.1)</summary>
+      <p class="ans">Homogeen: overal even sterk, evenwijdige veldlijnen op gelijke afstand. Radiaal: loopt vanuit één punt uiteen en wordt zwakker verder weg.</p></details>
+    <details><summary>4. Een proton wordt vanuit stilstand versneld door 5,0 kV. Bereken de eindsnelheid. (6.2)</summary>
+      <p class="ans">½ m v² = q U → v = √(2 × 1,602 · 10⁻¹⁹ × 5,0 · 10³ / 1,673 · 10⁻²⁷) = 9,8 · 10⁵ m s⁻¹.</p></details>
+    <details><summary>5. Een elektron doorloopt een spanning van 200 V. Hoeveel energie krijgt het, in eV en in J? (6.2)</summary>
+      <p class="ans">200 eV = 200 × 1,602 · 10⁻¹⁹ = 3,2 · 10⁻¹⁷ J.</p></details>
+    <details><summary>6. Waar ligt de magnetische zuidpool van de aarde, en hoe lopen veldlijnen rond een staafmagneet? (6.3)</summary>
+      <p class="ans">In het geografische noordpoolgebied. Buiten de magneet van N naar Z, binnenin van Z naar N: gesloten kringen.</p></details>
+    <details><summary>7. Noem drie manieren om het magneetveld van een spoel sterker te maken. (6.3)</summary>
+      <p class="ans">Grotere stroom, meer windingen, windingen dichter op elkaar.</p></details>
+    <details><summary>8. Een draad van 20 cm met 2,0 A staat loodrecht op een veld van 0,50 T. Bereken F<sub>L</sub>. En als de draad evenwijdig aan het veld ligt? (6.4)</summary>
+      <p class="ans">F<sub>L</sub> = B · I · ℓ = 0,50 × 2,0 × 0,20 = 0,20 N. Evenwijdig: F<sub>L</sub> = 0.</p></details>
+    <details><summary>9. Een proton met 3,0 · 10⁶ m s⁻¹ beweegt loodrecht op B = 0,20 T. Bereken F<sub>L</sub>. Verandert de snelheid van grootte? (6.4)</summary>
+      <p class="ans">F<sub>L</sub> = 0,20 × 1,602 · 10⁻¹⁹ × 3,0 · 10⁶ = 9,6 · 10⁻¹⁴ N. Nee: F<sub>L</sub> staat loodrecht op v, verricht geen arbeid, alleen de richting verandert.</p></details>
+    <details><summary>10. Een elektron beweegt naar rechts, B wijst het papier in. Welke kant op werkt F<sub>L</sub>? (6.4)</summary>
+      <p class="ans">De stroomrichting is tegengesteld aan het elektron, dus naar links. Linkerhand: B het papier in (handpalm naar je toe), vingers naar links → duim wijst naar <b>beneden</b>.</p></details>
+    <details><summary>11. B = 0,40 T maakt een hoek van 60° met de normaal van een raam van 25 cm². Bereken de flux. (6.5)</summary>
+      <p class="ans">Φ = B cos α · A = 0,40 × 0,50 × 25 · 10⁻⁴ = 5,0 · 10⁻⁴ Wb.</p></details>
+    <details><summary>12. De flux door een spoel van 200 windingen daalt in 0,10 s gelijkmatig van 5,0 · 10⁻⁴ Wb naar 0. Bereken U<sub>ind</sub>. (6.5)</summary>
+      <p class="ans">U = N · ΔΦ/Δt = 200 × 5,0 · 10⁻⁴ / 0,10 = 1,0 V.</p></details>
+    <details><summary>13. Waarom meet je geen spanning als een magneet stil in een spoel ligt? (6.5)</summary>
+      <p class="ans">De flux verandert niet, dus dΦ/dt = 0 en er wordt geen spanning opgewekt.</p></details>
+    <details><summary>14. Wat is het verschil tussen een elektromotor en een dynamo? (6.4/6.5)</summary>
+      <p class="ans">Elektromotor: elektrische → bewegingsenergie (lorentzkracht). Dynamo: bewegingsenergie → elektrische energie (inductie), geeft een wisselspanning.</p></details>
+  </div>
+</section>
+
+<footer>NOVA Natuurkunde VWO · Hoofdstuk 6 · Elektrische en magnetische velden.</footer>
 </main>
 </body>
 </html>
